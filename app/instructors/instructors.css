@@ -1,0 +1,177 @@
+/* Instructors */
+
+.instructor-profilecard-wrapper {
+  display: flex;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: stretch;
+  padding: clamp(1.5rem, 4vw, 2.6rem);
+  border: 1px solid var(--line);
+  border-radius: 1.35rem;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.045), transparent 18rem),
+    linear-gradient(145deg, rgba(18, 18, 18, 0.98), rgba(5, 5, 5, 0.99));
+  box-shadow: var(--shadow);
+}
+
+.spotlight-slide.is-active .instructor-profilecard-wrapper {
+  border-color: rgba(255, 255, 255, 0.24);
+  box-shadow: 0 42px 95px -42px rgba(0, 0, 0, 0.9);
+}
+
+.instructor-profilecard-wrapper .pc-card-wrapper {
+  flex: 0 0 auto;
+  width: min(340px, 40vw);
+}
+
+.instructor-profilecard-wrapper .pc-card {
+  height: 100%;
+  min-height: 320px;
+}
+
+.instructor-profilecard-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.instructor-experience,
+.instructor-expertise-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.instructor-experience svg,
+.instructor-expertise-heading svg {
+  width: 0.9rem;
+  color: var(--blue);
+}
+
+.instructor-expertise-heading {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  color: var(--muted);
+}
+
+.instructor-expertise-heading svg {
+  color: var(--gold);
+}
+
+.instructor-bio {
+  margin: 1rem 0 1.5rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.8;
+}
+
+.instructor-profilecard-details .skill-list {
+  margin-top: 0.75rem;
+}
+
+.instructor-profilecard-details .skill-list span {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--muted-strong);
+  padding: 0.45rem 0.7rem;
+}
+
+.instructor-spotlight-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.instructor-spotlight-footer span {
+  position: relative;
+  padding-left: 0.7rem;
+  color: var(--muted);
+  font-size: 0.62rem;
+}
+
+.instructor-spotlight-footer span::before {
+  position: absolute;
+  top: 0.42em;
+  left: 0;
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 50%;
+  background: var(--blue);
+  content: "";
+}
+
+.instructor-role {
+  margin-bottom: 1rem;
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.skill-list span {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.035);
+  padding: 0.35rem 0.55rem;
+  color: var(--muted-strong);
+  font-size: 0.62rem;
+}
+
+@media (max-width: 768px) {
+  .instructor-profilecard-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .instructor-profilecard-wrapper .pc-card-wrapper {
+    width: 100%;
+  }
+
+  .instructor-profilecard-details {
+    text-align: center;
+  }
+
+  .instructor-experience,
+  .instructor-expertise-heading {
+    justify-content: center;
+  }
+
+  .instructor-bio {
+    font-size: 0.8rem;
+  }
+
+  .instructor-profilecard-details .skill-list {
+    justify-content: center;
+  }
+
+  .instructor-spotlight-footer {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .instructor-profilecard-wrapper {
+    padding: 1rem;
+  }
+
+  .instructor-bio {
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,11 @@
+import type { Metadata } from "next"
+import AdminDashboard from "@/components/AdminDashboard"
+
+export const metadata: Metadata = {
+  title: "Admin Dashboard",
+  description: "Real-time analytics dashboard for SPC Training Center administrators.",
+}
+
+export default function AdminPage() {
+  return <AdminDashboard />
+}
